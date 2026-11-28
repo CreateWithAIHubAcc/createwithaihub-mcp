@@ -9,6 +9,7 @@
 Works in **Claude Code, Codex, Gemini CLI, Cursor, VS Code, Windsurf, Claude Desktop** and any other app that supports MCP.
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.createwithaihub%2Fhub-d97757?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.createwithaihub)
+[![mcptry status and score](https://mcptry.com/badge/com.createwithaihub/hub)](https://mcptry.com/servers/com.createwithaihub/hub)
 [![Free, no account](https://img.shields.io/badge/free-no_account-2f7d4f?style=flat-square)](#privacy)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-✓-101014?style=flat-square)](#claude-code)
 [![Codex](https://img.shields.io/badge/Codex-✓-101014?style=flat-square)](#codex)
