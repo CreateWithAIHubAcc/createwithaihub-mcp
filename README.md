@@ -1,14 +1,21 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="CreateWithAI Hub: tell Claude what you're building and get the right AI tools" width="100%">
+<img src="assets/banner.png" alt="CreateWithAI Hub: tell your AI what you're building and get the right tools" width="100%">
 
 # CreateWithAI Hub MCP
 
-**Tell your AI assistant what you're building. Get the MCP servers, skills, coding agents, templates and APIs for every step, and set them up without leaving your editor.**
+**Tell your AI what you're building. Get the MCP servers, skills, coding agents, templates and APIs for every step, and set them up without leaving the app you work in.**
+
+Works in **Claude Code, Codex, Gemini CLI, Cursor, VS Code, Windsurf, Claude Desktop** and any other app that supports MCP.
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.createwithaihub%2Fhub-d97757?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=com.createwithaihub)
-[![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-101014?style=flat-square)](#claude-code-plugin-recommended)
 [![Free, no account](https://img.shields.io/badge/free-no_account-2f7d4f?style=flat-square)](#privacy)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-✓-101014?style=flat-square)](#claude-code)
+[![Codex](https://img.shields.io/badge/Codex-✓-101014?style=flat-square)](#codex)
+[![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-✓-101014?style=flat-square)](#gemini-cli)
+[![Cursor](https://img.shields.io/badge/Cursor-✓-101014?style=flat-square)](#cursor)
+[![VS Code](https://img.shields.io/badge/VS_Code-✓-101014?style=flat-square)](#vs-code)
+[![Windsurf](https://img.shields.io/badge/Windsurf-✓-101014?style=flat-square)](#windsurf)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/CreateWithAIHubAcc/createwithaihub-mcp?style=flat-square)](https://github.com/CreateWithAIHubAcc/createwithaihub-mcp/stargazers)
 
@@ -25,19 +32,23 @@ project means hours of searching, comparing READMEs and copying setup snippets.
 
 [CreateWithAI Hub](https://createwithaihub.com) is a hand-checked directory of AI tools, MCP servers, skills, coding
 agents, templates, models and APIs, each one linked to its official source. This MCP server puts that directory inside
-Claude Code, Claude Desktop, Cursor, VS Code, Codex, Windsurf and Gemini CLI, so your assistant can **plan your stack,
+the AI app you already use, so your assistant can **plan your stack,
 compare options and install the MCP servers you pick**.
 
 - 🧭 **Plans the whole stack.** Describe the project; get the options for each step (coding agent, database and auth, payments, testing, design, docs…), ranked for the app you work in.
 - ✅ **Checked, not scraped.** Every listing is reviewed by a person and links to its official site, docs and repo.
-- ⚡ **One-step setup.** Ready-made install config for 7 clients, so the server you pick is running in seconds.
+- 🔌 **Works everywhere.** One URL for every MCP app: Claude Code, Codex, Gemini CLI, Cursor, VS Code, Windsurf, Claude Desktop and more.
+- ⚡ **One-step setup.** It also writes the install config for the servers you pick, for 7 apps, so they're running in seconds.
 - 🔒 **Read-only, free, no account.** No API key, no sign-up, nothing written anywhere.
 
 ## Install
 
-### Claude Code plugin (recommended)
+One URL works in every app that supports MCP: **`https://createwithaihub.com/mcp`** (streamable HTTP, no key, no headers).
+Pick your app:
 
-Adds the MCP server **plus** a skill that tells Claude when to use it, and two slash commands.
+### Claude Code
+
+**Plugin (recommended):** the MCP server plus a skill that tells Claude when to use it, and two slash commands.
 
 ```text
 /plugin marketplace add CreateWithAIHubAcc/createwithaihub-mcp
@@ -46,29 +57,38 @@ Adds the MCP server **plus** a skill that tells Claude when to use it, and two s
 
 Then try `/createwithaihub:plan a SaaS with logins and Stripe subscriptions`.
 
-<details>
-<summary><b>Claude Code (MCP server only)</b></summary>
+**Or just the MCP server:**
 
 ```bash
 claude mcp add --transport http createwithaihub https://createwithaihub.com/mcp
 ```
-</details>
 
-<details>
-<summary><b>Claude Desktop / claude.ai</b></summary>
+### Codex
 
-Settings → Connectors → **Add custom connector**
+`~/.codex/config.toml`:
 
-```text
-Name: createwithaihub
-URL:  https://createwithaihub.com/mcp
+```toml
+[mcp_servers.createwithaihub]
+url = "https://createwithaihub.com/mcp"
 ```
 
-Then enable the connector in a chat.
-</details>
+Needs a Codex version with streamable HTTP support.
 
-<details>
-<summary><b>Cursor</b></summary>
+### Gemini CLI
+
+`~/.gemini/settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "createwithaihub": {
+      "httpUrl": "https://createwithaihub.com/mcp"
+    }
+  }
+}
+```
+
+### Cursor
 
 `~/.cursor/mcp.json` (every project) or `.cursor/mcp.json` (one project):
 
@@ -81,10 +101,8 @@ Then enable the connector in a chat.
   }
 }
 ```
-</details>
 
-<details>
-<summary><b>VS Code</b></summary>
+### VS Code
 
 `.vscode/mcp.json`:
 
@@ -100,21 +118,8 @@ Then enable the connector in a chat.
 ```
 
 Start the server from the MCP view or the file's Start button.
-</details>
 
-<details>
-<summary><b>Codex</b></summary>
-
-`~/.codex/config.toml`:
-
-```toml
-[mcp_servers.createwithaihub]
-url = "https://createwithaihub.com/mcp"
-```
-</details>
-
-<details>
-<summary><b>Windsurf</b></summary>
+### Windsurf
 
 `~/.codeium/windsurf/mcp_config.json`:
 
@@ -127,33 +132,19 @@ url = "https://createwithaihub.com/mcp"
   }
 }
 ```
-</details>
 
-<details>
-<summary><b>Gemini CLI</b></summary>
+### Claude Desktop / claude.ai
 
-`~/.gemini/settings.json`:
+Settings → Connectors → **Add custom connector**, name `createwithaihub`, URL `https://createwithaihub.com/mcp`. Then
+enable it in a chat.
 
-```json
-{
-  "mcpServers": {
-    "createwithaihub": {
-      "httpUrl": "https://createwithaihub.com/mcp"
-    }
-  }
-}
-```
-</details>
+### Any other MCP app
 
-<details>
-<summary><b>Any other MCP client</b></summary>
-
-Streamable HTTP endpoint: `https://createwithaihub.com/mcp`. No headers or auth needed.
-</details>
+Add a remote (streamable HTTP) server with the URL `https://createwithaihub.com/mcp`. No key or headers needed.
 
 ## What you can ask
 
-Just talk to your assistant normally:
+Just talk to your assistant normally, in any of these apps:
 
 > I want to build a CRM for my small sales team. What should I use?
 
@@ -165,7 +156,7 @@ Just talk to your assistant normally:
 
 > Which agent skills help with UI design?
 
-With the Claude Code plugin you also get:
+The Claude Code plugin also adds slash commands:
 
 | Command | What it does |
 |---|---|
@@ -174,7 +165,7 @@ With the Claude Code plugin you also get:
 
 ### Example
 
-`/createwithaihub:plan a SaaS app with user accounts and Stripe subscriptions` returns something like:
+"I'm building a SaaS app with user accounts and Stripe subscriptions. What should I use?" returns something like:
 
 ```text
 1. Build it with an AI coding agent
