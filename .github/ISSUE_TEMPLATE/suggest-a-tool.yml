@@ -1,0 +1,30 @@
+name: Suggest a tool
+description: An AI tool, MCP server, skill, template or API that should be in the directory
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: e.g. Playwright MCP
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      description: The official website or repository
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What is it good for?
+      description: One or two lines on what it does and who it helps
+  - type: checkboxes
+    id: relation
+    attributes:
+      label: Disclosure
+      options:
+        - label: I work on or for this tool

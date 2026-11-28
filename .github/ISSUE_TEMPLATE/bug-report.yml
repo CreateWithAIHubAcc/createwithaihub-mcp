@@ -1,0 +1,26 @@
+name: Report a problem
+description: A wrong detail, a broken link, or the plugin or MCP server not working
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - A listing (wrong detail or broken link)
+        - The MCP server
+        - The Claude Code plugin (skill or commands)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: For a listing, include its URL. For the MCP server or plugin, include the prompt or command and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Which app?
+      placeholder: e.g. Claude Code 2.x, Cursor, VS Code

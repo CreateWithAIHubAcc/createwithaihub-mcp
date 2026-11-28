@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "createwithaihub": {
+      "type": "http",
+      "url": "https://createwithaihub.com/mcp"
+    }
+  }
+}

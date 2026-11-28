@@ -1,0 +1,26 @@
+{
+  "name": "createwithaihub",
+  "owner": {
+    "name": "CreateWithAI",
+    "url": "https://createwithaihub.com"
+  },
+  "metadata": {
+    "description": "CreateWithAI Hub for Claude Code: find the AI tools, MCP servers, skills and templates for what you're building."
+  },
+  "plugins": [
+    {
+      "name": "createwithaihub",
+      "source": "./",
+      "description": "Tell Claude what you're building and get the MCP servers, skills, coding agents, templates and APIs for each step, with setup for your editor. Read-only, free, no account.",
+      "author": {
+        "name": "CreateWithAI",
+        "url": "https://createwithaihub.com"
+      },
+      "homepage": "https://createwithaihub.com/connect",
+      "repository": "https://github.com/CreateWithAIHubAcc/createwithaihub-mcp",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["mcp", "mcp-server", "ai-tools", "directory", "skills", "coding-agents", "templates", "project-planning"]
+    }
+  ]
+}

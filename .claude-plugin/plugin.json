@@ -1,0 +1,14 @@
+{
+  "name": "createwithaihub",
+  "version": "1.0.0",
+  "description": "Tell Claude what you're building and get the MCP servers, skills, coding agents, templates and APIs for each step, with setup for your editor. Read-only, free, no account.",
+  "author": {
+    "name": "CreateWithAI",
+    "url": "https://createwithaihub.com"
+  },
+  "homepage": "https://createwithaihub.com/connect",
+  "privacyPolicyUrl": "https://createwithaihub.com/privacy",
+  "repository": "https://github.com/CreateWithAIHubAcc/createwithaihub-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "ai-tools", "directory", "skills", "coding-agents", "templates", "project-planning"]
+}
